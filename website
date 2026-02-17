@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTs. Adda`wa II Bekasi - Unggul dalam Prestasi, Santun dalam Budi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1351&q=80'); background-size: cover; background-position: center; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-emerald-700 text-white sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-white p-1 rounded-full w-12 h-12 flex items-center justify-center">
+                   <i class="fas fa-mosque text-emerald-700 text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg leading-tight uppercase">MTs. Adda`wa II</h1>
+                    <p class="text-xs">Bekasi Barat</p>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-6 font-medium">
+                <a href="#beranda" class="hover:text-emerald-200 transition">Beranda</a>
+                <a href="#profil" class="hover:text-emerald-200 transition">Profil</a>
+                <a href="#akademik" class="hover:text-emerald-200 transition">Akademik</a>
+                <a href="#ppdb" class="bg-yellow-500 px-4 py-1 rounded-full text-emerald-900 hover:bg-yellow-400 transition">PPDB 2026/2027</a>
+            </nav>
+            <button class="md:hidden text-2xl" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden fixed inset-0 bg-emerald-800 z-40 flex flex-col items-center justify-center space-y-8 text-white text-xl">
+        <button class="absolute top-5 right-5 text-3xl" onclick="toggleMenu()">&times;</button>
+        <a href="#beranda" onclick="toggleMenu()">Beranda</a>
+        <a href="#profil" onclick="toggleMenu()">Profil</a>
+        <a href="#akademik" onclick="toggleMenu()">Akademik</a>
+        <a href="#ppdb" class="bg-yellow-500 px-6 py-2 rounded-full text-emerald-900" onclick="toggleMenu()">PPDB 2026/2027</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-gradient h-[600px] flex items-center text-white">
+        <div class="container mx-auto px-4 text-center md:text-left">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Membangun Generasi <br><span class="text-yellow-400">Berakhlak & Cerdas</span></h2>
+            <p class="text-lg md:text-xl mb-8 max-w-2xl">Selamat Datang di Portal Resmi MTs. Adda`wa II Bekasi. Kami berkomitmen menyelenggarakan pendidikan berkualitas berbasis nilai-nilai Islam.</p>
+            <div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+                <a href="#ppdb" class="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3 rounded-lg font-bold text-center transition">Daftar Sekarang (PPDB)</a>
+                <a href="#profil" class="bg-white/20 hover:bg-white/30 backdrop-blur-sm text-white px-8 py-3 rounded-lg font-bold text-center border border-white transition">Kenali Kami Lebih Dekat</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="container mx-auto px-4 -mt-12 relative z-10">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-emerald-600">
+                <div class="text-3xl font-bold text-emerald-700">300+</div>
+                <div class="text-sm text-gray-500 uppercase tracking-wider">Siswa Aktif</div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-emerald-600">
+                <div class="text-3xl font-bold text-emerald-700">25</div>
+                <div class="text-sm text-gray-500 uppercase tracking-wider">Guru Kompeten</div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-emerald-600">
+                <div class="text-3xl font-bold text-emerald-700">12</div>
+                <div class="text-sm text-gray-500 uppercase tracking-wider">Ekstrakurikuler</div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-lg text-center border-b-4 border-emerald-600">
+                <div class="text-3xl font-bold text-emerald-700">A</div>
+                <div class="text-sm text-gray-500 uppercase tracking-wider">Akreditasi</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PPDB Form Section -->
+    <section id="ppdb" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-xl overflow-hidden">
+                <div class="bg-emerald-800 p-8 text-white">
+                    <h3 class="text-2xl font-bold">Penerimaan Peserta Didik Baru (PPDB) 2026/2027</h3>
+                    <p class="opacity-80">Sesuai standar pendataan EMIS 4.0 Kementerian Agama RI</p>
+                </div>
+                
+                <form id="ppdbForm" class="p-8 space-y-6">
+                    <!-- Progress Bar -->
+                    <div class="flex items-center space-x-4 mb-8">
+                        <div class="flex-1 h-2 bg-emerald-100 rounded-full overflow-hidden">
+                            <div id="formProgress" class="h-full bg-emerald-600 w-1/3 transition-all duration-500"></div>
+                        </div>
+                        <span id="stepIndicator" class="text-sm font-semibold text-emerald-700">Langkah 1 dari 3</span>
+                    </div>
+
+                    <!-- Step 1: Identitas Siswa -->
+                    <div id="step1" class="space-y-4">
+                        <h4 class="font-bold text-lg border-b pb-2 flex items-center">
+                            <i class="fas fa-user-circle mr-2 text-emerald-600"></i> Data Identitas Siswa
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Nama Lengkap (Sesuai Akta)</label>
+                                <input type="text" class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none" placeholder="Masukkan nama lengkap">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">NISN (10 Digit)</label>
+                                <input type="number" class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none" placeholder="Contoh: 0123456789">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">NIK (Sesuai KK)</label>
+                                <input type="number" class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none" placeholder="16 digit NIK">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Tempat Lahir</label>
+                                <input type="text" class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Tanggal Lahir</label>
+                                <input type="date" class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Jenis Kelamin</label>
+                                <select class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none">
+                                    <option>Laki-laki</option>
+                                    <option>Perempuan</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Alamat & Orang Tua (Hidden by default) -->
+                    <div id="step2" class="space-y-4 hidden">
+                         <h4 class="font-bold text-lg border-b pb-2 flex items-center">
+                            <i class="fas fa-home mr-2 text-emerald-600"></i> Alamat & Data Orang Tua
+                        </h4>
+                        <div>
+                            <label class="block text-sm font-medium mb-1">Alamat Lengkap</label>
+                            <textarea class="w-full p-2 border rounded focus:ring-2 focus:ring-emerald-500 outline-none" rows="3"></textarea>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Nama Ayah Kandung</label>
+                                <input type="text" class="w-full p-2 border rounded outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Nama Ibu Kandung</label>
+                                <input type="text" class="w-full p-2 border rounded outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">No. WhatsApp Wali</label>
+                                <input type="tel" class="w-full p-2 border rounded outline-none" value="08">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium mb-1">Penghasilan Per Bulan</label>
+                                <select class="w-full p-2 border rounded outline-none">
+                                    <option>< Rp 1.000.000</option>
+                                    <option>Rp 1.000.000 - Rp 3.000.000</option>
+                                    <option>> Rp 3.000.000</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Berkas (Hidden by default) -->
+                    <div id="step3" class="space-y-4 hidden">
+                         <h4 class="font-bold text-lg border-b pb-2 flex items-center">
+                            <i class="fas fa-file-upload mr-2 text-emerald-600"></i> Upload Dokumen Pendukung (Format PDF/JPG)
+                        </h4>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="border-2 border-dashed border-gray-300 p-4 rounded-lg text-center">
+                                <i class="fas fa-id-card text-2xl mb-2 text-gray-400"></i>
+                                <p class="text-xs mb-2">Scan Kartu Keluarga (KK)</p>
+                                <input type="file" class="text-xs">
+                            </div>
+                            <div class="border-2 border-dashed border-gray-300 p-4 rounded-lg text-center">
+                                <i class="fas fa-graduation-cap text-2xl mb-2 text-gray-400"></i>
+                                <p class="text-xs mb-2">Scan Ijazah / SKL</p>
+                                <input type="file" class="text-xs">
+                            </div>
+                        </div>
+                        <div class="bg-yellow-50 p-4 rounded border border-yellow-200 text-sm text-yellow-800">
+                             <i class="fas fa-info-circle mr-1"></i> Pastikan data yang diisi valid untuk proses sinkronisasi ke sistem <strong>EMIS 4.0</strong>.
+                        </div>
+                    </div>
+
+                    <!-- Navigation Buttons -->
+                    <div class="flex justify-between pt-6">
+                        <button type="button" id="prevBtn" class="px-6 py-2 bg-gray-200 rounded-lg hidden" onclick="nextStep(-1)">Kembali</button>
+                        <button type="button" id="nextBtn" class="px-6 py-2 bg-emerald-700 text-white rounded-lg ml-auto" onclick="nextStep(1)">Lanjut</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-900 text-white py-12">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8">
+            <div>
+                <h4 class="text-xl font-bold mb-4">MTs. Adda`wa II</h4>
+                <p class="text-emerald-100 mb-4 italic">"Membina Ummat, Mencetak Generasi Qur'ani"</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center hover:bg-emerald-700 transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center hover:bg-emerald-700 transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 bg-emerald-800 rounded-full flex items-center justify-center hover:bg-emerald-700 transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Hubungi Kami</h4>
+                <ul class="space-y-3 text-emerald-100">
+                    <li class="flex items-start">
+                        <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                        <span>Jl. Patriot Dalam, Jakasampurna, Kec. Bekasi Barat, Kota Bekasi, Jawa Barat 17145</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-phone mr-3"></i>
+                        <span>0895-3597-45590</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fas fa-envelope mr-3"></i>
+                        <span>mtsaddawa2@sch.id</span>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-xl font-bold mb-4">Lokasi Sekolah</h4>
+                <div class="rounded-lg overflow-hidden h-40 bg-emerald-800 flex items-center justify-center">
+                    <span class="text-sm opacity-50 text-center px-4">[ Peta Lokasi Jl. Patriot Dalam Bekasi ]</span>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-emerald-800 mt-12 pt-8 text-center text-sm text-emerald-300">
+            &copy; 2026 MTs. Adda`wa II Bekasi. Semua Hak Dilindungi.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/62895359745590" class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition-transform z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        let currentStep = 1;
+
+        function toggleMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+        }
+
+        function nextStep(step) {
+            const prevStep = currentStep;
+            currentStep += step;
+
+            if (currentStep > 3) {
+                showModal();
+                currentStep = 3;
+                return;
+            }
+
+            // Update UI steps
+            document.getElementById(`step${prevStep}`).classList.add('hidden');
+            document.getElementById(`step${currentStep}`).classList.remove('hidden');
+
+            // Update progress bar & text
+            const progress = (currentStep / 3) * 100;
+            document.getElementById('formProgress').style.width = `${progress}%`;
+            document.getElementById('stepIndicator').innerText = `Langkah ${currentStep} dari 3`;
+
+            // Update buttons
+            document.getElementById('prevBtn').classList.toggle('hidden', currentStep === 1);
+            document.getElementById('nextBtn').innerText = currentStep === 3 ? 'Kirim Pendaftaran' : 'Lanjut';
+        }
+
+        function showModal() {
+            const modal = document.createElement('div');
+            modal.className = "fixed inset-0 bg-black/50 flex items-center justify-center z-[100] px-4";
+            modal.innerHTML = `
+                <div class="bg-white p-8 rounded-2xl max-w-sm w-full text-center shadow-2xl">
+                    <div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-check text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pendaftaran Terkirim!</h3>
+                    <p class="text-gray-600 text-sm mb-6">Data pendaftaran anda sedang diproses untuk verifikasi EMIS 4.0. Harap tunggu konfirmasi via WhatsApp.</p>
+                    <button onclick="this.parentElement.parentElement.remove()" class="w-full bg-emerald-700 text-white py-2 rounded-lg font-bold">Tutup</button>
+                </div>
+            `;
+            document.body.appendChild(modal);
+        }
+    </script>
+</body>
+</html>
